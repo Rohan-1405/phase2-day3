@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4f7fc;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Header */
+
+.top-header{
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:70px;
+
+    background:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 20px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+
+    z-index:1000;
+}
+
+.header-right{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+/* Layout */
+
+.dashboard-layout{
+    display:flex;
+    margin-top:70px;
+}
+
+/* Sidebar */
+
+.sidebar{
+
+    width:250px;
+    min-height:100vh;
+
+    background:#111827;
+
+    color:white;
+
+    padding:25px;
+
+    transition:.3s;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+
+    padding:15px;
+    margin-bottom:10px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.sidebar li:hover{
+    background:#4f46e5;
+}
+
+.sidebar i{
+    margin-right:10px;
+}
+
+/* Main */
+
+.main-content{
+
+    flex:1;
+
+    padding:30px;
+}
+
+/* Cards */
+
+.dashboard-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+}
+
+/* Chart */
+
+.chart-container{
+
+    height:250px;
+
+    display:flex;
+    align-items:flex-end;
+
+    gap:15px;
+
+    margin-top:20px;
+}
+
+.bar{
+
+    flex:1;
+
+    background:linear-gradient(
+    to top,
+    #4f46e5,
+    #06b6d4);
+
+    border-radius:10px;
+}
+
+/* Dark Mode */
+
+.dark-mode{
+    background:#111827;
+    color:white;
+}
+
+.dark-mode .dashboard-card,
+.dark-mode .top-header{
+    background:#1f2937;
+    color:white;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        position:fixed;
+
+        left:-250px;
+        top:70px;
+
+        z-index:999;
+    }
+
+    .sidebar.show{
+        left:0;
+    }
+
+    .main-content{
+        padding:15px;
+    }
+
+}
